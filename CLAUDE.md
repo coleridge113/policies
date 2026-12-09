@@ -6,6 +6,7 @@ Public legal pages (privacy policy, terms of service, data deletion instructions
 Must pass before every commit:
 - Format: `npx prettier --check .` (fix: `npx prettier --write .`)
 - Lint: `npx html-validate "**/*.html"`
+- Links: `npx linkinator . --recurse` (0 broken; checks internal and external links. Not in the pre-commit hook: it needs the network.)
 - Tests: none (static pages)
 - Build: none (files are served as-is)
 
@@ -26,3 +27,4 @@ Must pass before every commit:
 Plain HTML + one shared CSS file, no build step. Each policy is its own page with a stable URL, because those URLs get pasted into the Meta app settings and must not move.
 
 ## Gotchas
+- Prettier writes `<!doctype html>` and self-closed void tags (`<meta ... />`); `.htmlvalidate.json` sets `doctype-style` and `void-style` to accept them. Keep pages in Prettier's style; don't change one tool's rules without the other.
