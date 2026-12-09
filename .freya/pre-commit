@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Run by Freya's hook before every `git commit`. Non-zero exit blocks the commit.
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+
+npx --yes prettier --check .
+
+# html-validate errors on a glob with no matches, so skip it until pages exist.
+if git ls-files --cached --others --exclude-standard -- '*.html' | grep -q .; then
+  npx --yes html-validate "**/*.html"
+fi

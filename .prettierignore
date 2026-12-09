@@ -1,0 +1,2 @@
+# Tracker and docs are edited row by row by Freya sessions; Prettier's table alignment would fail every edit.
+*.md
