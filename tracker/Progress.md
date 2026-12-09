@@ -1,0 +1,8 @@
+# Progress
+
+What each session did, newest first. Keep 50 rows; older ones go to Progress-archive.md.
+
+| Date | Task | What happened |
+|---|---|---|
+| 2026-12-09 | F01 plan | Spec and plan approved; 5 tasks, main session. `main` has no commits: user chose to keep setup on the feature branch, so the setup lands on `main` with F01's PR. |
+| 2026-12-09 | Setup | Tracker started; state as of 2026-12-09 (empty folder). |
