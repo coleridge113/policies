@@ -1,7 +1,7 @@
 ## >>> WHERE WE LEFT OFF (2026-12-09) <<<
 Branch: feat/policy-pages
-State: tasks 1-4 done, checks green. Gap fixed: added `.htmlvalidate.json` (lowercase doctype, self-closed void tags) because Prettier rewrites those and html-validate's defaults reject them; pages use `<!doctype html>`.
-NEXT: task 5, link check and tracker/Spec.md §4.
+State: all tasks done, checks green. Link check: `npx linkinator . --recurse` (the plan's `--skip` regex scanned 0 links) found 8 links, 0 broken. NEXT: user trial. Earlier note: Gap fixed: added `.htmlvalidate.json` (lowercase doctype, self-closed void tags) because Prettier rewrites those and html-validate's defaults reject them; pages use `<!doctype html>`.
+Ready to try.
 
 # Policy pages plan
 Spec: [2026-12-09-policy-pages-design.md](../specs/2026-12-09-policy-pages-design.md). Execution: main session.

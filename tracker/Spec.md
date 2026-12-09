@@ -13,6 +13,7 @@ See `CLAUDE.md`.
 - Owner: the user, as an individual.
 - Repo: https://github.com/coleridge113/policies (public; the GitHub account is on Free, and Pages from a private repo needs a paid plan).
 - Hosting: GitHub Pages, not enabled yet. Expected URL: https://coleridge113.github.io/policies/
+- Fixed page URLs (pasted into Meta, never rename): `privacy.html`, `terms.html`, `data-deletion.html` under the base URL above; `index.html` and `style.css` alongside.
 - Meta requires a Privacy Policy URL and a Data Deletion Instructions URL (or callback) before the app goes live; a Terms of Service URL is optional.
 - Data a Messenger bot receives: page-scoped user ID (PSID), message text and attachments, and the user's name and profile picture if fetched through the Graph API.
 
